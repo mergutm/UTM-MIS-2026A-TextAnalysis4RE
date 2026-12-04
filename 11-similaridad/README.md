@@ -2,16 +2,6 @@
 
 # Similitud y agrupación de requisitos de software
 
-**Guía didáctica en Python para Google Colab**
-
-Objetivos:
-- Representar requisitos como vectores (*embeddings*).
-- Medir similitud entre requisitos, términos y documentos.
-- Reducir dimensionalidad con PCA.
-- Comparar K-means y clustering jerárquico aglomerativo.
-
-> **Alcance del prototipo.** Se emplean diez requisitos sintéticos y breves. Word2Vec se entrena con este pequeño corpus solo para demostrar el procedimiento; sus vectores no tendrán la calidad de un modelo entrenado con millones de palabras. Para GloVe se usa un modelo preentrenado disponible mediante `gensim.downloader`. El modelo GloVe de ejemplo está entrenado en inglés, por lo que se incluyen traducciones aproximadas únicamente para esa demostración. En un proyecto real, preferir vectores preentrenados en español o multilingües.
-
 ## Preparación del entorno
 
 Instalar las bibliotecas necesarias. La instalación de `gensim` y la descarga posterior de los vectores preentrenados pueden tardar algunos minutos.
